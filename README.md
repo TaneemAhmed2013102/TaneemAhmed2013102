@@ -6,7 +6,7 @@ I am a Computer Science graduate and an MSc Data Science student at **TU Dortmun
 
 My work currently spans three areas: **mobile application development**, **computer vision research for colour vision deficiency**, and **graph based node classification**.
 
-[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories) · [ICPCID]((https://icpc.global/ICPCID/5176KYSX0HC8)) · [Email](mailto:taneem.ahmed@tu-dortmund.de) 
+[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories) · [ICPCID](https://icpc.global/ICPCID/5176KYSX0HC8) · [Email](mailto:taneem.ahmed@tu-dortmund.de) 
 
 ---
 

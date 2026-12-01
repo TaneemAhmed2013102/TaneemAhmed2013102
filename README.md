@@ -1,12 +1,14 @@
 # Taneem Ahmed
 
-### iOS Developer · Data Science Graduate Student · Applied Deep Learning
+**MSc Data Science @ TU Dortmund University · iOS Developer · Machine Learning Research**
 
-I am a Computer Science graduate and an MSc Data Science student at **TU Dortmund University**. I enjoy building iOS applications and exploring how machine learning and graph based methods can solve practical problems.
+I am a Computer Science graduate and Data Science master's student interested in building thoughtful software and understanding the ideas behind it. I develop native iOS applications with **Swift, UIKit, SwiftUI and ARKit**, while exploring applied machine learning through research in **computer vision and graph-based learning**.
 
-My work currently spans three areas: **mobile application development**, **computer vision research for colour vision deficiency**, and **graph based node classification**.
+My research includes CNN autoencoder based image enhancement for **colour vision deficiency**, as well as experimental approaches to **node classification** using PageRank, Personalized PageRank and Heat Kernel PageRank. I enjoy moving between implementation, mathematical reasoning and experimentation.
 
-[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories) · [ICPCID](https://icpc.global/ICPCID/5176KYSX0HC8) · [Email](mailto:taneem.ahmed@tu-dortmund.de) 
+**Areas I work in:** iOS engineering · Computer vision · Graph machine learning · Applied AI
+
+[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories)
 
 ---
 

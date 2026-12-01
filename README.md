@@ -8,7 +8,8 @@ My research includes CNN autoencoder based image enhancement for **colour vision
 
 **Areas I work in:** iOS engineering · Computer vision · Graph machine learning · Applied AI
 
-[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories) · [ICPCID](https://icpc.global/ICPCID/5176KYSX0HC8) · [Email](mailto:taneem.ahmed@tu-dortmund.de)
+
 
 ---
 

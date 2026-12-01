@@ -1,6 +1,6 @@
 # Taneem Ahmed
 
-**MSc Data Science @ TU Dortmund University · iOS Developer · Machine Learning Research**
+**MSc Data Science @ TU Dortmund University · iOS Developer · Deep Learning Research**
 
 I am a Computer Science graduate and Data Science master's student interested in building thoughtful software and understanding the ideas behind it. I develop native iOS applications with **Swift, UIKit, SwiftUI and ARKit**, while exploring applied machine learning through research in **computer vision and graph-based learning**.
 
@@ -147,7 +147,7 @@ An augmented reality project that places a 3D Moon model into the surrounding en
 
 - 🎓 MSc Data Science student at **TU Dortmund University**.
 - 📱 Interested in native iOS engineering and practical mobile applications.
-- 🧠 Interested in applied machine learning, computer vision and graph learning.
+- 🧠 Interested in applied deep/machine learning, computer vision and graph learning.
 - 🛠️ I value understanding the reasoning behind an implementation, not just making it work.
 
 ---

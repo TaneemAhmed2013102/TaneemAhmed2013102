@@ -6,7 +6,7 @@ I am a Computer Science graduate and Data Science master's student interested in
 
 My research includes CNN autoencoder based image enhancement for **colour vision deficiency**, as well as experimental approaches to **node classification** using PageRank, Personalized PageRank and Heat Kernel PageRank. I enjoy moving between implementation, mathematical reasoning and experimentation.
 
-**Areas I work in:** iOS engineering · Computer vision · Graph machine learning · Applied AI
+**Areas I work in:** iOS engineering · Deep Learning · Computer vision · Graph machine learning · Applied AI
 
 [LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories) · [ICPCID](https://icpc.global/ICPCID/5176KYSX0HC8) · [Email](mailto:taneem.ahmed@tu-dortmund.de)
 

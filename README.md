@@ -1,95 +1,155 @@
-# Hi, I'm Taneem Ahmed 👋
+# Taneem Ahmed
 
-**iOS Developer | MSc Data Science @ TU Dortmund University**
+### iOS Developer · Data Science Graduate Student · Applied Machine Learning
 
-I build iOS applications with **Swift, UIKit, SwiftUI and ARKit**, and I also work on machine learning and image processing. My interests sit at the intersection of practical software engineering, mobile applications and applied AI.
+I am a Computer Science graduate and an MSc Data Science student at **TU Dortmund University**. I enjoy building iOS applications and exploring how machine learning and graph based methods can solve practical problems.
 
-- 🎓 MSc Data Science student at **TU Dortmund University**
-- 📱 Focused on iOS development with Swift, UIKit, SwiftUI and ARKit
-- 🤖 Research experience with CNN autoencoders and image enhancement for colour vision deficiency
-- 🧩 Background in computer science, mathematics, physics and competitive programming
+My work currently spans three areas: **mobile application development**, **computer vision research for colour vision deficiency**, and **graph based node classification**.
 
-[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub](https://github.com/TaneemAhmed2013102)
+[LinkedIn](https://www.linkedin.com/in/taneem-ahmed-248149215/) · [GitHub repositories](https://github.com/TaneemAhmed2013102?tab=repositories) · [Email](mailto:taneem.ahmed@northsouth.edu)
 
 ---
 
-## Featured projects
+## Explore my work
 
-### Rulery — AR measurement app
-An iOS augmented reality app that uses ARKit and 3D vector calculations to measure distances between real-world points. It places virtual markers and measurement lines into the camera view.
-
-**Built with:** Swift, ARKit, 3D vector mathematics  
-[View project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/Augmented%20Reality%20Apps/Rulery)
-
-### WinkChat — Real-time messaging
-A UIKit messaging application backed by Firebase Authentication and Cloud Firestore, with conversations stored and retrieved from the cloud.
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/WinkChat/Documentation/img1.PNG" width="190" alt="WinkChat app screen" />
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/WinkChat/Documentation/img2.PNG" width="190" alt="WinkChat app screen" />
+<p align="center">
+  <a href="#research"><strong>Research</strong></a> ·
+  <a href="#ios-development"><strong>iOS Development</strong></a> ·
+  <a href="#other-software-projects"><strong>Software Projects</strong></a> ·
+  <a href="#technical-toolkit"><strong>Technical Toolkit</strong></a>
 </p>
 
-**Built with:** Swift, UIKit, Firebase Authentication, Cloud Firestore  
-[View project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/WinkChat)
+<details open>
+<summary><strong>Research highlights — computer vision and graph machine learning</strong></summary>
 
-### Clima — Weather app
-A location-aware weather app that retrieves local weather using device location and supports manual city search. Includes dark and light interface previews.
+### 1. Autoencoder-based image enhancement for colour vision deficiency
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/Clima/Documentation/DarkMode.PNG" width="190" alt="Clima dark mode" />
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/Clima/Documentation/LightMode.PNG" width="190" alt="Clima light mode" />
-</p>
+**Bachelor's thesis:** *Autoencoder-Based Enhancement of Daltonized Images for Color Vision Deficiency (CVD): A Comparative Study with Glass-Based Correction*
 
-**Built with:** Swift, UIKit, CoreLocation, URLSession, Codable, OpenWeather API  
-[View project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/Clima)
+This research investigates whether a CNN based autoencoder can enhance daltonized images to improve colour information for people with colour vision deficiency. The work compares image enhancement with traditional glass based correction approaches.
 
-### Hack404News — Hacker News reader
-A SwiftUI application that accesses Hacker News content through the Algolia REST API.
+**Research components**
+- Daltonization and colour vision deficiency simulation.
+- CNN autoencoder based image enhancement.
+- Image quality and perceptual evaluation using **SSIM, MS-SSIM, PSNR and LPIPS**.
+- Comparative evaluation against glass based correction approaches.
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/SwiftUI%20Apps/Hack404News/Documentation/img1.PNG" width="190" alt="Hack404News app screen" />
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/SwiftUI%20Apps/Hack404News/Documentation/img2.PNG" width="190" alt="Hack404News app screen" />
-</p>
+The repository documents reported comparisons, including a 22.9% increase in distinct colours against Vino and a 29% improvement in CCI against EnChroma-Cx1. These are project reported results; see the research documentation for methodology and context.
 
-**Built with:** Swift, SwiftUI, Algolia REST API, URLSession, Codable  
-[View project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/SwiftUI%20Apps/Hack404News)
+**Explore:** [Research repository](https://github.com/TaneemAhmed2013102/Daltonization) · [Research documentation (PDF)](https://github.com/TaneemAhmed2013102/Daltonization/blob/main/Research_Documentation.pdf)
 
-### CatchyMoon — Augmented reality
-An ARKit and SceneKit project that places a 3D Moon model into the user's surroundings using horizontal plane detection and raycasting.
+### 2. Graph-based node classification
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/Augmented%20Reality%20Apps/CatchyMoon/Documentation/img1.PNG" width="190" alt="CatchyMoon augmented reality scene" />
-  <img src="https://raw.githubusercontent.com/TaneemAhmed2013102/iOS-Swift-App-Development/main/Augmented%20Reality%20Apps/CatchyMoon/Documentation/img2.PNG" width="190" alt="CatchyMoon augmented reality scene" />
-</p>
+This project explores node classification in citation networks, where each node represents a research paper and edges represent citation links. The notebooks investigate graph propagation and ranking based approaches for semi supervised node classification.
 
-**Built with:** Swift, ARKit, SceneKit, raycasting  
-[View project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/Augmented%20Reality%20Apps/CatchyMoon)
+**Datasets represented in the project**
+- **Cora:** 2,708 nodes, 5,429 edges, 7 classes.
+- **CiteSeer:** 3,327 nodes, 4,732 edges, 6 classes.
+- **PubMed:** 19,717 nodes, 44,338 edges, 3 classes.
+
+**Methods explored in the notebooks**
+- PageRank based node scoring and propagation.
+- Personalized PageRank (PPR) based feature propagation.
+- Heat Kernel PageRank (HKPR), including a heat diffusion approximation associated with Graph Diffusion Convolution (GDC).
+- Experiments with an OGC classifier and graph based embedding updates.
+
+The repository contains separate notebooks for dataset specific experiments and alternative propagation approaches. It is an experimental research code collection rather than a packaged software library.
+
+**Explore:** [Node Classification repository](https://github.com/TaneemAhmed2013102/Node-Classification)
+
+</details>
 
 ---
 
-## Data science & research
+## iOS development
 
-### Image enhancement for colour vision deficiency
-My bachelor's thesis explored **autoencoder-based enhancement of daltonized images** and compared the approach with glass-based colour correction methods.
+I build native iOS applications using Swift, UIKit, SwiftUI and ARKit. Here are selected projects from my iOS portfolio.
 
-The research used a CNN autoencoder and image quality/perceptual metrics including **SSIM, MS-SSIM, PSNR and LPIPS**.
+<details open>
+<summary><strong>Rulery — augmented reality measurement</strong></summary>
 
-[Explore the research repository](https://github.com/TaneemAhmed2013102/Daltonization)
+An AR measurement app that uses the device camera, ARKit and 3D vector calculations to measure distances between real world points. It places virtual markers and measurement lines in the camera view.
 
-### Other software projects
-- [ShasthoSeba](https://github.com/TaneemAhmed2013102/ShasthoSeba) — hospital management web application.
-- [BechaKena Scraper](https://github.com/TaneemAhmed2013102/BechaKena_Scraper) — web scraping project with Django and React.
+**Technologies:** Swift · ARKit · 3D vector mathematics
+
+[Open source code and project details](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/Augmented%20Reality%20Apps/Rulery)
+</details>
+
+<details>
+<summary><strong>WinkChat — Firebase messaging application</strong></summary>
+
+A UIKit based messaging application using Firebase Authentication and Cloud Firestore to support user authentication and cloud stored conversations.
+
+**Technologies:** Swift · UIKit · Firebase Authentication · Cloud Firestore
+
+[Open project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/WinkChat)
+</details>
+
+<details>
+<summary><strong>Clima — location-aware weather application</strong></summary>
+
+A weather application that retrieves local weather using device location and supports searching for a city manually. The project includes dark and light interface modes.
+
+**Technologies:** Swift · UIKit · CoreLocation · URLSession · Codable · OpenWeather API
+
+[Open project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/Clima)
+</details>
+
+<details>
+<summary><strong>Hack404News — Hacker News reader</strong></summary>
+
+A SwiftUI application that retrieves Hacker News content through the Algolia REST API.
+
+**Technologies:** Swift · SwiftUI · Algolia REST API · URLSession · Codable
+
+[Open project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/SwiftUI%20Apps/Hack404News)
+</details>
+
+<details>
+<summary><strong>CatchyMoon — AR scene placement</strong></summary>
+
+An augmented reality project that places a 3D Moon model into the surrounding environment using ARKit, SceneKit, horizontal plane detection and raycasting.
+
+**Technologies:** Swift · ARKit · SceneKit
+
+[Open project](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development/tree/main/Augmented%20Reality%20Apps/CatchyMoon)
+</details>
+
+[Browse all iOS projects](https://github.com/TaneemAhmed2013102/iOS-Swift-App-Development)
+
+---
+
+## Other software projects
+
+- **[ShasthoSeba](https://github.com/TaneemAhmed2013102/ShasthoSeba)** — a hospital management web application built as a software project, with a React frontend and Express/MySQL backend.
+- **[BechaKena Scraper](https://github.com/TaneemAhmed2013102/BechaKena_Scraper)** — a web scraping project with Django and React components.
 
 ---
 
 ## Technical toolkit
 
-**iOS:** Swift, UIKit, SwiftUI, ARKit, SceneKit, CoreLocation, Firebase, URLSession, Codable  
-**Languages:** Python, C, C++, Java, Swift  
-**Data science & AI:** PyTorch, CNNs, autoencoders, image processing, SSIM, MS-SSIM, PSNR, LPIPS  
-**Web & data:** React, Express, Django, MySQL, SQL, REST APIs  
-**Tools:** Xcode, Git, GitHub, CocoaPods, Swift Package Manager, Google Colab
+| Area | Technologies and methods |
+|---|---|
+| iOS development | Swift, UIKit, SwiftUI, ARKit, SceneKit, CoreLocation, Firebase |
+| Programming | Python, Swift, C, C++, Java |
+| Machine learning | PyTorch, CNNs, autoencoders, image processing |
+| Image evaluation | SSIM, MS-SSIM, PSNR, LPIPS |
+| Graph learning | Node classification, PageRank, PPR, HKPR, DGL, PyTorch |
+| Web and data | React, Express, Django, MySQL, SQL, REST APIs |
+| Tools | Xcode, Git, GitHub, CocoaPods, Swift Package Manager, Google Colab |
 
 ---
 
-*I enjoy building useful applications, exploring applied AI and continuously improving the way I design and develop software.*
+## A little more about me
+
+- 🎓 MSc Data Science student at **TU Dortmund University**.
+- 📱 Interested in native iOS engineering and practical mobile applications.
+- 🧠 Interested in applied machine learning, computer vision and graph learning.
+- 🛠️ I value understanding the reasoning behind an implementation, not just making it work.
+
+---
+
+<p align="center">
+  <strong>Thanks for visiting my profile.</strong><br/>
+  Feel free to explore the repositories and research notebooks linked above.
+</p>

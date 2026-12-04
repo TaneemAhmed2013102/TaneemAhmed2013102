@@ -156,3 +156,9 @@ An augmented reality project that places a 3D Moon model into the surrounding en
   <strong>Thanks for visiting my profile.</strong><br/>
   Feel free to explore the repositories and research notebooks linked above.
 </p>
+
+---
+
+## Portfolio website
+
+[Visit my interactive portfolio](https://taneemahmed2013102.github.io/)

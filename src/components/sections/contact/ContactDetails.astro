@@ -1,11 +1,4 @@
 ---
-// components
-import Container from "../../elements/Container.astro"
-import ContactItem from "./ContactItem.astro"
+import Container from "../../elements/Container.astro"; import Heading from "../../elements/Heading.astro"; import Link from "../../elements/Link.astro";
 ---
-<Container variant={'md'}>
-    <div class="flex lg:flex-row flex-col gap-8 text-base-900">
-        <ContactItem title="Email" contact="peterjones@email.com" />
-        <ContactItem title="Phone" contact="(555) 123-4567" />
-    </div>
-</Container>
+<Container variant={'md'}><Heading tagName="h2" tagSize="h2" class="text-center">Find me here</Heading><div class="flex flex-col items-center gap-6 text-base-900"><Link variant={'inline'} href="mailto:taneem.ahmed@tu-dortmund.de">taneem.ahmed@tu-dortmund.de ↗</Link><Link variant={'inline'} target="_blank" href="https://www.linkedin.com/in/taneem-ahmed-248149215/">LinkedIn ↗</Link><Link variant={'inline'} target="_blank" href="https://github.com/TaneemAhmed2013102">GitHub ↗</Link></div></Container>

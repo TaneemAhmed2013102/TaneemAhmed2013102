@@ -39,7 +39,7 @@ This research investigates whether a CNN-based autoencoder can enhance daltonize
 
 The repository documents reported comparisons, including a 22.9% increase in distinct colours against Vino and a 29% improvement in CCI against EnChroma-Cx1. These are project-reported results; see the research documentation for methodology and context.
 
-**Explore:** [Research repository](https://github.com/TaneemAhmed2013102/Daltonization) · [Research documentation (PDF)](https://github.com/TaneemAhmed2013102/Daltonization/blob/main/Research_Documentation.pdf)
+**Explore:** [Research repository](https://github.com/TaneemAhmed2013102/Daltonization) · [Research documentation (PDF)](https://github.com/TaneemAhmed2013102/Daltonization/blob/main/Research_Documentation.pdf) · [Research Portfolio](https://taneemahmed2013102.github.io/Daltonization/)
 
 ### 2. Graph-based node classification
 
